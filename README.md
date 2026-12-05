@@ -31,14 +31,14 @@ fun_fact: I turn coffee into code ☕ → 💻
   <a href="https://www.linkedin.com/in/harun/">
     <img src="https://img.shields.io/badge/LinkedIn-Harun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>&nbsp;
-  <a href="https://github.com/Runtax-html">
-    <img src="https://img.shields.io/badge/GitHub-Runtax--html-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/harunajaa">
+    <img src="https://img.shields.io/badge/GitHub-harunajaa-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Runtax-html&color=0ea5e9&label=Profile+Views&style=flat-square" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/followers/Runtax-html?label=Followers&style=flat-square&color=0ea5e9&logo=github" />
+  <img src="https://komarev.com/ghpvc/?username=harunajaa&color=0ea5e9&label=Profile+Views&style=flat-square" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/followers/harunajaa?label=Followers&style=flat-square&color=0ea5e9&logo=github" />
 </p>
 
 <!-- ══════════════════════════════════════ TECH STACK ══════════════════════════════════════ -->
@@ -83,13 +83,13 @@ fun_fact: I turn coffee into code ☕ → 💻
 <h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Runtax-html&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&icon_color=0ea5e9&title_color=0ea5e9&text_color=c9d1d9" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=harunajaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&icon_color=0ea5e9&title_color=0ea5e9&text_color=c9d1d9" alt="GitHub Stats" />
   &nbsp;
-  <img width="48%" src="https://streak-stats.demolab.com?user=Runtax-html&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9&sideLabels=c9d1d9&dates=6e7681&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=harunajaa&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9&sideLabels=c9d1d9&dates=6e7681&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Runtax-html&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0ea5e9&text_color=c9d1d9" alt="Top Languages" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harunajaa&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0ea5e9&text_color=c9d1d9" alt="Top Languages" />
 </p>
 
 <!-- ══════════════════════════════════════ CONTRIBUTION GRAPH ══════════════════════════════════════ -->
@@ -98,7 +98,7 @@ fun_fact: I turn coffee into code ☕ → 💻
 
 <p align="center">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=Runtax-html&bg_color=0d1117&color=0ea5e9&line=0ea5e9&point=7dd3fc&area=true&area_color=0ea5e9&hide_border=true" width="95%" alt="Activity Graph" />
+    <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=harunajaa&bg_color=0d1117&color=0ea5e9&line=0ea5e9&point=7dd3fc&area=true&area_color=0ea5e9&hide_border=true" width="95%" alt="Activity Graph" />
   </a>
 </p>
 
@@ -107,7 +107,7 @@ fun_fact: I turn coffee into code ☕ → 💻
 <h2>🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Runtax-html/Runtax-html/output/github-snake-dark.svg" alt="Snake animation" width="95%" />
+  <img src="https://raw.githubusercontent.com/harunajaa/harunajaa/output/github-snake-dark.svg" alt="Snake animation" width="95%" />
 </p>
 
 <!-- ══════════════════════════════════════ QUOTE ══════════════════════════════════════ -->
